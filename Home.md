@@ -2,10 +2,11 @@ Welcome!
 
 TarnaBot is a small library to create Telegram bots, written in Qt5/C++.
 
-Read here to [Get Started](https://github.com/Codenegaar/TarnaBot/wiki/Getting-Started)!
+## Why to use TarnaBot?
 
-Examples are to be added soon.
+## How to use TarnaBot?
+* [Getting Started](https://github.com/Codenegaar/TarnaBot/wiki/Getting-Started)
 
-Documentation is to be added soon.
+## Documentation
 
-Video tutorials are to be added.
+## Examples and tutorials
