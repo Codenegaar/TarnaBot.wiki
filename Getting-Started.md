@@ -40,4 +40,12 @@ Qt Creator automatically opens App's .pro file after adding the library. The las
     QT += network
 and we are done.
 
+Now, all you should do is to start coding! You can create an instance of TarnaBot class or derive a class from it.
+There are two methods of update fetching:
+* Automatic
+* Manual
+
+Passing the parameter "interval" to the constructor makes it automatic. Be sure to pass a positive (> 0) value, this value determines the update fetching interval in milliseconds. To do it manually don't pass or pass a negative or zero value as an interval. In both methods, the getUpdate method will return an instance of Update (useful for manual fetching) and emits an "updateReceived" signal which carries an "Update" instance and can be connected and processed.
+
 ### See also
+[Using a proxy](https://github.com/Codenegaar/TarnaBot/wiki/Using-a-proxy)
