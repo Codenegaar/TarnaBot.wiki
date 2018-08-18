@@ -7,19 +7,12 @@ Create a "Subdirs project" using Qt Creator, give it a name like "MyFirstBot", a
 Clone or submodule the library into a directory named lib inside your project's root directory. Your project's structure should look like this:
 
     .
-
     |__ App
-
     |   |__ main.cpp
-
     |   |__ App.pro
-
     |__ lib
-
     |   |__ TarnaBot
-
     |       |__ TarnaBot.pro
-
     |__ MyFirstBot.pro
 
 Then go to MyFirstBot.pro and edit it as follows:
