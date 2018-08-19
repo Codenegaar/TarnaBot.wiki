@@ -26,14 +26,17 @@ Then go to MyFirstBot.pro and edit it as follows:
     App.depends = TarnaBot
     CONFIG += ordered
 
-and you have TarnaBot added to your project. Now add it as a library to App. Right click on App in the left pane and 
-choose "Add library", then choose "Internal library" and you should find tarnabot listed. DO NOT FORGET to add "/include" to the include path.
+and you have TarnaBot added to your project. Now add it as a library to App. Right click on App in the left pane and choose "Add library", then choose "Internal library" and you should find tarnabot listed. DO NOT FORGET to add "/include" to the include path.
 
 Qt Creator automatically opens App's .pro file after adding the library. The last step is to add the network module to our app. At the beginning of the .pro file, add
     QT += network
 and we are done.
 
+# Creating a bot object
 Now, all you should do is to start coding! You can create an instance of TarnaBot class or derive a class from it.
+Then call the appropriate constructor to create an object. You can set the proxy and/or type of update fetching through the constructor.
+
+# Update fetching
 There are two methods of update fetching:
 * Automatic
 * Manual
